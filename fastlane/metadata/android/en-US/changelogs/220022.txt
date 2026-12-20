@@ -1,0 +1,9 @@
+Added
+- Added client.addSidebarFooterIcon and SidebarFooterIcon so plugins can add compact icon buttons with badges to the sidebar footer
+- Added support for workflow_v2 and future Hub trigger formats in paseo hub export and paseo hub run
+
+Improved
+- Cached timeline row matching to speed up opening chats with long turns
+- Skipped idle parent agents and batched active parent reads when scanning running provider subagents
+
+Full notes: https://paseo.sh/changelog
